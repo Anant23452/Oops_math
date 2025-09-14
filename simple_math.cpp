@@ -26,3 +26,6 @@ int main(){
     
 
 }
+// composite even number of factor except perfect sq 
+
+// if  any number has factors except 1 and n, then for sure half of the factors will lie before <= sqrt(n )
